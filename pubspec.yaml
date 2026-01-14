@@ -1,7 +1,16 @@
 name: country_iso
-description: A pure Dart package for converting ISO 3166-1 alpha-2 country codes to alpha-3, numeric codes, and country names.
+description: A pure Dart package for converting ISO 3166-1 alpha-2 country codes to alpha-3, numeric codes, and country names. Perfect for Flutter flag display!
 version: 1.0.0
 repository: https://github.com/Collins-01/country-iso
+homepage: https://github.com/Collins-01/country-iso
+issue_tracker: https://github.com/Collins-01/country-iso/issues
+
+topics:
+  - country
+  - iso
+  - flags
+  - flutter
+  - country-codes
 
 environment:
   sdk: ^3.8.1
